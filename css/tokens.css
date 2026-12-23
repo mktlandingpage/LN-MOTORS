@@ -1,0 +1,20 @@
+:root{
+  color-scheme:dark;
+  /* Cores, a partir da logo */
+  --color-primary:#0B0D18; --color-secondary:#111522; --color-tertiary:#1B1F2C;
+  --color-accent:#D99A37; --color-accent-hover:#E9B45B;
+  --color-white:#FFFFFF; --color-off-white:#F4F4F4;
+  --color-silver:#BFC0C2; --color-metal:#85888D; --color-metal-dark:#565A63;
+  --color-line:rgba(191,192,194,.2); --color-line-light:#DCDDDF; --color-error:#F0B7A4;
+  /* Tipografia */
+  --font-primary:Montserrat,"Helvetica Neue",Arial,sans-serif;
+  --font-sm:13px; --font-md:15px; --font-lg:16px; --font-xl:20px;
+  --font-2xl:clamp(26px,2.6vw,38px); --font-hero:clamp(min(33px,8.6vw),3.5vw,60px);
+  --weight-regular:400; --weight-medium:500; --weight-semi:600; --weight-bold:700;
+  /* Espaços */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px; --space-9:96px;
+  --radius-sm:2px; --radius-md:4px;
+  --shadow-overlay:0 4px 16px rgba(0,0,0,.45);
+  --container-width:1280px; --gutter:clamp(16px,4vw,48px); --margin:max(var(--gutter),calc((100vw - var(--container-width))/2));
+  --ease:200ms ease;
+}
